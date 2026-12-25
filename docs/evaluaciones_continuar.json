@@ -1,0 +1,201 @@
+[
+  {
+    "portal": "getonboard",
+    "id_externo": "sales-executive-mercado-publico-rankmi-santiago",
+    "titulo": "Sales Executive B2g Mercado Público",
+    "url": "https://www.getonbrd.com/jobs/sales-executive-mercado-publico-rankmi-santiago",
+    "evaluacion": {
+      "track_id": "tech_b2b",
+      "track_nombre": "Tecnología, Comercial B2B y Proyectos TI",
+      "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+      "porcentaje_calce": 72.5,
+      "confianza_evaluacion": 70.0,
+      "decision": "Pendiente de verificación",
+      "motivo_decision": "Requisito(s) excluyente(s) sin evidencia en CV: Trayectoria demostrable vendiendo a organismos del Estado a través de ChileCompra / Mercado Público ( B2G)., Desde 4 años de experiencia manejando CRMs (idealmente Hubspot ) para gestionar embudos de venta..",
+      "excluyentes_incumplidos": [],
+      "excluyentes_no_acreditados": [
+        "Trayectoria demostrable vendiendo a organismos del Estado a través de ChileCompra / Mercado Público ( B2G).",
+        "Desde 4 años de experiencia manejando CRMs (idealmente Hubspot ) para gestionar embudos de venta."
+      ],
+      "mensaje_postulacion": "Estimado equipo de selección, cuento con sólida experiencia en el área comercial B2B, dirección de ventas y comercialización de soluciones tecnológicas, respaldada por mi formación como Ingeniero y una trayectoria liderando el crecimiento de empresas tecnológicas. Aunque no poseo experiencia previa en Mercado Público ni en el uso específico de Hubspot, mi capacidad para la prospección, gestión de clientes y desarrollo de negocios me permite adaptarme rápidamente a los desafíos de este rol. Quedo a su disposición para conversar sobre cómo aportar valor a su equipo de ventas B2G."
+    }
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "alumno-en-practica-ing-comercial-area-riesgos-tecnicos-bice-vida-santiago",
+    "titulo": "Alumno en Práctica Ing. Comercial Área Riesgos Técnicos",
+    "url": "https://www.getonbrd.com/jobs/alumno-en-practica-ing-comercial-area-riesgos-tecnicos-bice-vida-santiago",
+    "evaluacion": {
+      "track_id": "tech_b2b",
+      "track_nombre": "Tecnología, Comercial B2B y Proyectos TI",
+      "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+      "porcentaje_calce": 70.5,
+      "confianza_evaluacion": 70.0,
+      "decision": "Pendiente de verificación",
+      "motivo_decision": "Requisito(s) excluyente(s) sin evidencia en CV: En búsqueda de práctica profesional, Contar con seguro escolar otorgado por la casa de estudios.",
+      "excluyentes_incumplidos": [],
+      "excluyentes_no_acreditados": [
+        "En búsqueda de práctica profesional",
+        "Contar con seguro escolar otorgado por la casa de estudios"
+      ],
+      "mensaje_postulacion": "Estimado equipo, soy egresado de Ingeniería Civil Industrial de la Pontificia Universidad Católica de Valparaíso, con fuerte interés en el análisis de datos, la automatización y la gestión de proyectos técnicos. Cuento con formación complementaria en AWS y automatización, y me entusiasma aportar capacidad analítica a su área de Riesgos Técnicos. Quedo a su disposición para conversar sobre mi postulación."
+    }
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "account-executive-lirmi-chile-spa-santiago",
+    "titulo": "Account Executive SaaS B2B – Venta a Colegios",
+    "url": "https://www.getonbrd.com/jobs/account-executive-lirmi-chile-spa-santiago",
+    "evaluacion": {
+      "track_id": "tech_b2b",
+      "track_nombre": "Tecnología, Comercial B2B y Proyectos TI",
+      "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+      "porcentaje_calce": 79.5,
+      "confianza_evaluacion": 75.0,
+      "decision": "Recomendar postulación",
+      "motivo_decision": "Buen calce ponderado (79.5%).",
+      "excluyentes_incumplidos": [],
+      "excluyentes_no_acreditados": [],
+      "mensaje_postulacion": "Estimado equipo de selección, cuento con una sólida trayectoria comercial liderando ventas B2B y proyectos de tecnología, destacando en la dirección de SGI Soluciones y ROXI Computación con crecimientos superiores al 40% en ventas y manejo de relaciones corporativas complejas. Poseo una marcada orientación a resultados, negociación consultiva y capacidad para posicionar valor estratégico frente a los clientes. Me entusiasma postular a esta posición para aportar mi experiencia al equipo comercial."
+    }
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "business-development-rep-bdr-zerviz-technologies-santiago",
+    "titulo": "Business Development Rep. (BDR)",
+    "url": "https://www.getonbrd.com/jobs/business-development-rep-bdr-zerviz-technologies-santiago",
+    "evaluacion": {
+      "track_id": "tech_b2b",
+      "track_nombre": "Tecnología, Comercial B2B y Proyectos TI",
+      "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+      "porcentaje_calce": 71.5,
+      "confianza_evaluacion": 75.0,
+      "decision": "Descartar",
+      "motivo_decision": "Requisito(s) excluyente(s) incumplido(s): Experiencia entre 0 y 2 años.",
+      "excluyentes_incumplidos": [
+        "Experiencia entre 0 y 2 años"
+      ],
+      "excluyentes_no_acreditados": [
+        "Manejo de Excel intermedio"
+      ],
+      "mensaje_postulacion": "Estimados equipo de Zerviz, presento mi postulación a la posición de Business Development Representative. Con una sólida formación como Ingeniero y amplia experiencia comercial B2B en la industria tecnológica, estoy muy interesado en aportar valor al equipo, aprender de forma continua y potenciar las estrategias comerciales de la compañía."
+    }
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "alumno-en-practica-experiencia-de-clientes-bice-vida-santiago",
+    "titulo": "Alumno en Práctica Experiencia de Clientes",
+    "url": "https://www.getonbrd.com/jobs/alumno-en-practica-experiencia-de-clientes-bice-vida-santiago",
+    "evaluacion": {
+      "track_id": "tech_b2b",
+      "track_nombre": "Tecnología, Comercial B2B y Proyectos TI",
+      "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+      "porcentaje_calce": 22.0,
+      "confianza_evaluacion": 25.0,
+      "decision": "Evaluación incompleta",
+      "motivo_decision": "Confianza insuficiente (25.0% < 50.0%).",
+      "excluyentes_incumplidos": [
+        "Estudiantes de Diseño, Publicidad o Ingeniería Comercial que requieran realizar su práctica profesional"
+      ],
+      "excluyentes_no_acreditados": [
+        "Manejo de Adobe Creative Cloud y Microsoft Office 360",
+        "Contar con seguro escolar otorgado por la casa de estudios"
+      ],
+      "mensaje_postulacion": "Estimado equipo, agradezco su oferta para la práctica en Experiencia de Clientes. Cuento con una sólida formación en ingeniería y amplia trayectoria profesional. Quedo a su disposición para conversar sobre cómo mis capacidades analíticas pueden aportar a su equipo."
+    }
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "alumno-en-practica-en-marketing-digital-bice-vida-santiago",
+    "titulo": "Alumno en Práctica en Marketing Digital",
+    "url": "https://www.getonbrd.com/jobs/alumno-en-practica-en-marketing-digital-bice-vida-santiago",
+    "evaluacion": {
+      "track_id": "gerencia_general",
+      "track_nombre": "Dirección y Gerencia General",
+      "archivo_pdf": "data/cvs_raw/cv_gerencia_general.pdf",
+      "porcentaje_calce": 23.5,
+      "confianza_evaluacion": 30.0,
+      "decision": "Evaluación incompleta",
+      "motivo_decision": "Confianza insuficiente (30.0% < 50.0%).",
+      "excluyentes_incumplidos": [],
+      "excluyentes_no_acreditados": [
+        "Estudiantes de Publicidad, Diseño o Ingeniería Comercial, que se encuentren en búsqueda de su práctica profesional.",
+        "Manejo de programas Adobe",
+        "Contar con seguro escolar otorgado por la casa de estudios."
+      ],
+      "mensaje_postulacion": "Estimado equipo, agradezco su oferta de práctica en Marketing Digital. Aunque mi perfil es de Ingeniería Civil Industrial y Mecánica, mi formación analítica me permite adaptarme a nuevos desafíos. Quedo a su disposición."
+    }
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "qa-automation-engineer-dynamic-devs-santiago",
+    "titulo": "QA Automation Engineer",
+    "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-dynamic-devs-santiago",
+    "evaluacion": {
+      "track_id": "tech_b2b",
+      "track_nombre": "Tecnología, Comercial B2B y Proyectos TI",
+      "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+      "porcentaje_calce": 8.0,
+      "confianza_evaluacion": 20.0,
+      "decision": "Evaluación incompleta",
+      "motivo_decision": "Confianza insuficiente (20.0% < 50.0%).",
+      "excluyentes_incumplidos": [],
+      "excluyentes_no_acreditados": [
+        "mínimo 2 años como QA funcional y 2+ años como QA automatizador",
+        "Experiencia automatizando pruebas: Pruebas funcionales, pruebas de humo y pruebas no funcionales",
+        "Experiencia con herramientas de control de versiones",
+        "Experiencia probando APIs (karate, api rest, entre otros)",
+        "Experiencia usando Selenium, Cucumber y Postman",
+        "BDD",
+        "TDD",
+        "Conocimientos en Java (Framework SPRING y/o SPRING BOOT).",
+        "Conocimientos realizando pruebas unitarias y de integración"
+      ],
+      "mensaje_postulacion": "Estimado equipo, cuento con una sólida formación en ingeniería y experiencia en proyectos tecnológicos y de gestión, además de una certificación complementaria en automatización de pruebas. Aunque mi trayectoria se ha enfocado principalmente en la dirección de operaciones y proyectos TI, me interesa aportar mis capacidades analíticas y técnicas a su equipo."
+    }
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "administrador-de-sistemas-bice-vida-santiago",
+    "titulo": "Administrador de Sistemas",
+    "url": "https://www.getonbrd.com/jobs/administrador-de-sistemas-bice-vida-santiago",
+    "evaluacion": {
+      "track_id": "tech_b2b",
+      "track_nombre": "Tecnología, Comercial B2B y Proyectos TI",
+      "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+      "porcentaje_calce": 45.5,
+      "confianza_evaluacion": 55.0,
+      "decision": "Descartar",
+      "motivo_decision": "Requisito(s) excluyente(s) incumplido(s): Formación: Ingeniería en Sistemas, Informática o carrera afín..",
+      "excluyentes_incumplidos": [
+        "Formación: Ingeniería en Sistemas, Informática o carrera afín."
+      ],
+      "excluyentes_no_acreditados": [
+        "Experiencia mínima de 2 años desarrollando el rol, trabajando en operación y administración de plataformas tecnológicas."
+      ],
+      "mensaje_postulacion": "Estimado equipo de selección, postulo al cargo de Administrador de Sistemas aportando mi sólida experiencia en gestión de proyectos de infraestructura tecnológica y dirección de empresas de TI. Aunque mi formación base es en Ingeniería Mecánica y Civil Industrial, cuento con especialización en DevOps y bases en AWS, además de una trayectoria comprobada en liderazgo técnico y comercial. Quedo a su disposición para conversar sobre cómo mis competencias pueden aportar valor a su organización."
+    }
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "analista-monitoreo-transaccional-junior-prontopaga-santiago-33f1",
+    "titulo": "Analista Monitoreo Transaccional (Junior)",
+    "url": "https://www.getonbrd.com/jobs/analista-monitoreo-transaccional-junior-prontopaga-santiago-33f1",
+    "evaluacion": {
+      "track_id": "tech_b2b",
+      "track_nombre": "Tecnología, Comercial B2B y Proyectos TI",
+      "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+      "porcentaje_calce": 54.0,
+      "confianza_evaluacion": 65.0,
+      "decision": "Descartar",
+      "motivo_decision": "Requisito(s) excluyente(s) incumplido(s): Título Técnico o Profesional Informática..",
+      "excluyentes_incumplidos": [
+        "Título Técnico o Profesional Informática."
+      ],
+      "excluyentes_no_acreditados": [
+        "Conocimientos básicos de MySQL para ejecutar y revisar consultas previamente definidas, realizando ajustes menores según requerimientos operativos."
+      ],
+      "mensaje_postulacion": "Estimados, presento mi postulación a la posición de Analista de Monitoreo Transaccional Junior. Cuento con formación en ingeniería y gran motivación por desarrollarme en áreas de tecnología y operaciones, aportando capacidad analítica y rápida curva de aprendizaje. Quedo a su disposición para conversar sobre cómo mis competencias pueden sumar valor a su equipo."
+    }
+  }
+]

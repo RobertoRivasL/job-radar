@@ -1,0 +1,783 @@
+[
+  {
+    "portal": "getonboard",
+    "id_externo": "sales-executive-mercado-publico-rankmi-santiago",
+    "categoria": "sales",
+    "titulo": "Sales Executive B2g Mercado Público",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li><strong>Formación:</strong> Título en Administración, Negocios, Ingeniería Comercial, Marketing o carreras afines.</li><li><strong>Dominio de Mercado Público (Excluyente):</strong> Trayectoria demostrable vendiendo a organismos del <strong>Estado</strong> a través de ChileCompra / Mercado Público (<strong>B2G).</strong></li><li><strong>Experiencia Comercial B2B:</strong> Desde <strong>3 años</strong> de experiencia comprobada en ventas B2B, con al menos 2 años enfocados en búsqueda de prospectos y gestión de contactos.</li><li>Desde 4 años de experiencia manejando CRMs (idealmente <strong>Hubspot</strong>) para gestionar embudos de venta.</li><li><strong>Será un Plus:</strong> Experiencia vendiendo plataformas tecnológicas, SaaS y/o Software.</li><li><strong>Será un mega Plus!:</strong> Contar con experiencia previa vendiendo tecnología de Recursos Humanos (HR Tech) específicamente en Mercado Público.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/sales-executive-mercado-publico-rankmi-santiago",
+    "fecha_extraccion": "2026-12-25T13:59:29.113995",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "alumno-en-practica-ing-comercial-area-riesgos-tecnicos-bice-vida-santiago",
+    "categoria": "sales",
+    "titulo": "Alumno en Práctica Ing. Comercial Área Riesgos Técnicos",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>Estudiantes de Ingeniería Civil Industrial, Civil en Informática, Estadística o carreras afines., que se encuentren en búsqueda de práctica profesional.</li><li>Interés por la automatización y el análisis de datos.</li><li>Capacidad analítica y habilidades para trabajar con usuarios.</li><li>Contar con seguro escolar otorgado por la casa de estudios.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/alumno-en-practica-ing-comercial-area-riesgos-tecnicos-bice-vida-santiago",
+    "fecha_extraccion": "2026-12-25T13:59:29.114147",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "gerente-de-ventas-regional-bsale-guadalajara",
+    "categoria": "sales",
+    "titulo": "Coordinador de Ventas Regional",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<p>Buscamos un perfil orientado a resultados, con experiencia comprobable liderando ejecución comercial y seguimiento de indicadores en entornos de canal y distribuidores.</p><p><strong>Requisitos:</strong></p><ul><li>Tienes Licenciatura en Negocios Internacionales, Administración Industrial, Comercio Internacional, Administración y Desarrollo Empresarial o áreas afines.</li><li> Cuentas con mínimo 3 años de experiencia en Siigo Aspel en prospección de clientes, elaboración de reportes, estrategias de ventas, administración de personal, indicadores de gestión, métricas de ventas y control de ventas.</li><li>Tienes alta orientación a resultados, dominio de indicadores y gestión de seguimiento de clientes.</li><li>Tienes experiencia y conocimiento en el manejo de Excel.</li><li>Disponibilidad para viajar en la zona Occidente de México (Guadalajara, Colima, Morelia).</li></ul><p><strong>Competencias clave:</strong> buscamos capacidad de liderazgo, comunicación efectiva y seguimiento disciplinado para asegurar que el canal ejecute semanalmente. Valoraríamos iniciativa para identificar oportunidades, planificar acciones y coordinar con mayoreo para medir resultados mensuales y avances de KPIs.</p>",
+    "url": "https://www.getonbrd.com/jobs/gerente-de-ventas-regional-bsale-guadalajara",
+    "fecha_extraccion": "2026-12-25T13:59:29.114190",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "senior-account-executive-devsu-mcallen-texas",
+    "categoria": "sales",
+    "titulo": "Senior Account Executive",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>5+ years of quota-carrying, full-cycle B2B sales experience, with a proven track record of winning new clients.</li><li>Experience selling to U.S. banks or credit unions, ideally engaging technology and operations leaders.</li><li>Technical fluency, with the ability to discuss core banking platforms, integrations, APIs, and cloud technologies with engineering leaders.</li><li>Experience managing complex sales cycles involving multiple stakeholders, security reviews, procurement, and executive decision-makers.</li><li>Experience participating in industry conferences and events, including hosting client dinners and networking activities.</li><li>Based in Dallas–Fort Worth, with the ability to travel across the assigned territory and attend national events.</li><li>Authorization to work in the United States.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/senior-account-executive-devsu-mcallen-texas",
+    "fecha_extraccion": "2026-12-25T13:59:29.114219",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "Existe una restricción extranjera; falta confirmar modalidad.",
+    "confianza_ubicacion": 80,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}",
+      "Restricción explícita de residencia o autorización extranjera en descripción"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "senior-account-manager-devsu-chicago-il",
+    "categoria": "sales",
+    "titulo": "Senior Account Manager",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>5+ years of experience in account management, client success, or enterprise relationship management, ideally within <strong>technology services, digital transformation, or software consulting</strong>.</li><li>Demonstrated success in <strong>meeting or exceeding growth and retention goals</strong>.</li><li>Experience managing a <strong>$2M+ book of business</strong> with proven revenue expansion results.</li><li>Strong communication, negotiation, and executive relationship-building skills.</li><li>Solid understanding of <strong>technology and digital solutions</strong>, with the ability to speak confidently to both technical and business stakeholders.</li><li>Proficiency with CRM and reporting tools (Salesforce, HubSpot, or equivalent).</li><li>Ability to travel domestically (estimated 20–30%) for client meetings and industry events.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/senior-account-manager-devsu-chicago-il",
+    "fecha_extraccion": "2026-12-25T13:59:29.114244",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "account-executive-lirmi-chile-spa-santiago",
+    "categoria": "sales",
+    "titulo": "Account Executive SaaS B2B – Venta a Colegios",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": 1950,
+    "salario_max": 3300,
+    "descripcion": "<p>Requisito excluyente:</p><ul><li>Mínimo 2 años cerrando ventas B2B con cuota propia. En tu postulación, indica tu cuota y % de cumplimiento del último año.</li><li>Se valora experiencia en SaaS, EdTech, new business (clientes nuevos) y sales closing (cierre de ventas).</li></ul><p>Competencias clave:</p><ul><li>Challenger Sales: Capacidad de interrumpir el pensamiento tradicional de los buyer personas más selectos, enseñando nuevas perspectivas de gestión y tomando el control de la venta.</li><li>Agudeza Financiera y Pedagógica: Habilidad para traducir beneficios técnicos en ROI para el dueño/sostenedor e impacto en el aula para el equipo directivo.</li><li>Disciplina en el Pipeline: Gestión de datos impecable en HubSpot para garantizar que las tasas de conversión (20% Outbound / 60% Inbound) sean auditables y consistentes por cohorte.</li><li>Resiliencia Consultiva: Firmeza para defender el valor del ticket y el precio frente a objeciones presupuestarias, posicionando a Lirmi como una inversión estratégica indispensable.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/account-executive-lirmi-chile-spa-santiago",
+    "fecha_extraccion": "2026-12-25T13:59:29.114269",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "ejecutivo-a-comercial-venta-cruzada-bsale-remote",
+    "categoria": "sales",
+    "titulo": "Ejecutivo(a) Comercial Venta Cruzada",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": 900,
+    "salario_max": 1400,
+    "descripcion": "<p>Buscamos un(a) Ejecutivo(a) Comercial con habilidades comerciales sólidas y una actitud enfocada en asesorar. Valoramos la experiencia reciente y verificable en venta cruzada por teléfono, así como la capacidad de conectar con clientes de manera clara y efectiva.</p><ul><li><strong>Formación:</strong> Bachiller certificado en adelante.</li><li><strong>Experiencia:</strong> mínimo 1 año reciente y certificable realizando venta cruzada de productos intangibles por canal telefónico.</li><li><strong>Habilidades comerciales:</strong> prospección de clientes y venta consultiva.</li><li><strong>Comunicación:</strong> escucha activa, claridad al explicar propuestas y manejo de objeciones.</li><li><strong>Requisitos técnicos:</strong> excelente conexión a internet para trabajo 100% remoto.</li><li><strong>Disponibilidad:</strong> horarios de capacitación y operación (Lunes a viernes 8:00 a.m. a 5:30 p.m.; sábados 8:00 a.m. a 12:00 p.m. en operación) y cumplimiento de jornada de 42 horas semanales.</li><li><strong>Competencias:</strong> autonomía, responsabilidad, constancia, orientación a metas y capacidad para aprender rápidamente.</li></ul><p>El cliente objetivo incluye contadores, empresarios y pymes, por lo que es importante que te adaptes al contexto del negocio y construyas confianza durante cada conversación.</p>",
+    "url": "https://www.getonbrd.com/jobs/ejecutivo-a-comercial-venta-cruzada-bsale-remote",
+    "fecha_extraccion": "2026-12-25T13:59:29.114293",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "kam-b2b-o-ejecutivo-b2c-bsale-morelia",
+    "categoria": "sales",
+    "titulo": "Partners Distributors Sales Executive o KAM",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>Eres profesional en Administración de empresas, Relaciones comerciales, Comercio Internacional, Mercadotecnia, Administración comercial, carreras afines, en curso o sin culminar</li><li>Experiencia mínima de 2 años en áreas de ventas, ejecutivo de ventas, ejecutivo de cuentas o ejecutivo B2B.</li><li>Experiencia en gestión de cartera de clientes, elaboración de presentaciones comerciales, seguimiento a indicadores, y organización de actividades de trade marketing (eventos, cambaceo, entre otros).</li><li>Conocimiento de Excel intermedio.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/kam-b2b-o-ejecutivo-b2c-bsale-morelia",
+    "fecha_extraccion": "2026-12-25T13:59:29.114317",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "prospectador-de-ventas-comunidadfeliz-remote-2aa8",
+    "categoria": "sales",
+    "titulo": "Prospectador de Ventas",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": 500,
+    "salario_max": 600,
+    "descripcion": "<ul><li>Experiencia comprobable en ventas, preferentemente B2B o SaaS (mínimo 2 años). </li><li>Manejo de CRM (preferentemente HubSpot) y capacidad para registrar y seguir oportunidades </li><li>Alto grado de organización y gestión del tiempo. Habilidades comunicacionales (Oral y escrita). </li><li>Manejo de herramientas de IA aplicables en ventas. Orientación a resultados (metas mensuales y trimestrales). </li><li>Capacidad de resolución de conflictos. </li><li>Competencia en el uso de herramientas digitales básicas (correo, google sheets).</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/prospectador-de-ventas-comunidadfeliz-remote-2aa8",
+    "fecha_extraccion": "2026-12-25T13:59:29.114378",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "business-development-rep-bdr-zerviz-technologies-santiago",
+    "categoria": "sales",
+    "titulo": "Business Development Rep. (BDR)",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": 1100,
+    "salario_max": 1400,
+    "descripcion": "<p>Buscamos un profesional con alto potencial de desarrollo, interesado en construir una carrera comercial en la industria tecnológica y en aprender a vender de manera consultiva. Esta posición forma parte de una estrategia de formación de futuros ejecutivos comerciales de Zerviz.</p><ul><li><strong>Formación:</strong> profesional titulado de Ingeniería Comercial (idealmente Ingeniería Civil Industrial o carreras afines).</li><li><strong>Experiencia:</strong> entre 0 y 2 años; consideramos recién titulados con alto potencial comercial.</li><li><strong>Interés:</strong> tecnología, inteligencia artificial, experiencia de clientes y venta consultiva B2B.</li><li><strong>Comunicación:</strong> excelentes habilidades de comunicación oral y escrita para contactar, entender necesidades y proponer próximos pasos.</li><li><strong>Capacidad analítica:</strong> habilidad para investigar, comprender negocios y traducir información en acciones comerciales.</li><li><strong>Trabajo y estilo:</strong> proactividad, autonomía, organización y orientación a resultados.</li><li><strong>Resiliencia:</strong> perseverancia, resiliencia y tolerancia a la frustración para sostener el ritmo de prospección.</li><li><strong>Aprendizaje:</strong> curiosidad intelectual y alta capacidad de aprendizaje para mejorar continuamente.</li><li><strong>Herramientas:</strong> manejo de Excel intermedio.</li><li><strong>Deseable:</strong> experiencia con CRM, especialmente Pipedrive; y herramientas como Apollo, L",
+    "url": "https://www.getonbrd.com/jobs/business-development-rep-bdr-zerviz-technologies-santiago",
+    "fecha_extraccion": "2026-12-25T13:59:29.114406",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "digital-performance-marketing-greenti-remote",
+    "categoria": "digital-marketing",
+    "titulo": "Digital Performance Marketing",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": 1300,
+    "salario_max": 1800,
+    "descripcion": "<p>Buscamos un perfil senior con mentalidad analítica y orientación a resultados para liderar la operación y evolución de estrategias de performance y automatización del marketing. En greenTi valoramos la colaboración, la mejora continua y la capacidad de convertir datos en acciones concretas.</p><ul><li><strong>Experiencia comprobable</strong> gestionando campañas de performance (búsqueda, display, social u otros canales) y optimizando métricas de negocio. Debes mostrar tus certificaciones al día.</li><li><strong>Conocimiento sólido</strong> de automatización del marketing y lifecycle (segmentación, journeys, lead nurturing, reactivación), con enfoque en impacto medible. </li><li><strong>Habilidad analítica</strong>: lectura de métricas, definición de hipótesis, ejecución de experimentos y evaluación de resultados (test, learnings y escalamiento).</li><li><strong>Tracking y medición</strong>: comprensión de atribución, eventos, conversiones y buenas prácticas para asegurar calidad de datos.</li><li><strong>Trabajo con equipos multidisciplinarios</strong>: coordinación con producto, data/analytics e ingeniería para implementar mejoras.</li><li><strong>Comunicación</strong>: capacidad de explicar decisiones y hallazgos a audiencias no técnicas y preparar reportes ejecutivos claros.</li><li><strong>Autonomía y ownership</strong>: proactividad para priorizar, proponer y liderar el cumplimiento de objetivos.</li><li><strong>Orientación al cliente</strong>: empatía, foco en necesi",
+    "url": "https://www.getonbrd.com/jobs/digital-performance-marketing-greenti-remote",
+    "fecha_extraccion": "2026-12-25T13:59:29.937965",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "alumno-en-practica-experiencia-de-clientes-bice-vida-santiago",
+    "categoria": "digital-marketing",
+    "titulo": "Alumno en Práctica Experiencia de Clientes",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>Estudiantes de Diseño, Publicidad o Ingeniería Comercial que requieran realizar su práctica profesional.</li><li>Interés en Experiencia Clientes.</li><li>Manejo de Adobe Creative Cloud y Microsoft Office 360.</li><li>Contar con seguro escolar otorgado por la casa de estudios.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/alumno-en-practica-experiencia-de-clientes-bice-vida-santiago",
+    "fecha_extraccion": "2026-12-25T13:59:29.938192",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "alumno-en-practica-en-marketing-digital-bice-vida-santiago",
+    "categoria": "digital-marketing",
+    "titulo": "Alumno en Práctica en Marketing Digital",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>Estudiantes de Publicidad, Diseño o Ingeniería Comercial, que se encuentren en búsqueda de su práctica profesional.</li><li>Manejo de programas Adobe <strong>(excluyente)</strong>.</li><li>Interés por el marketing digital y la creación de contenido.</li><li>Contar con seguro escolar otorgado por la casa de estudios.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/alumno-en-practica-en-marketing-digital-bice-vida-santiago",
+    "fecha_extraccion": "2026-12-25T13:59:29.938541",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "microsoft-365-sharepoint-onedrive-administrator-improving-remote",
+    "categoria": "digital-marketing",
+    "titulo": "Microsoft 365 / Sharepoint & Onedrive Administrator",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li><strong>5+ años de experiencia</strong> administrando entornos Microsoft 365, con foco en SharePoint Online y OneDrive for Business.</li><li><strong>Inglés intermedio/ avanzado</strong> (Obligatorio)</li><li>Experiencia comprobable planificando y ejecutando <strong>migraciones de gran escala</strong> desde servidores Windows File Shares hacia SharePoint Online y OneDrive.</li><li>Experiencia trabajando con grandes volúmenes de información (cientos de miles o millones de archivos).</li><li>Sólidos conocimientos de Windows File Shares, permisos NTFS y Active Directory.</li><li>Experiencia diseñando estructuras de SharePoint, bibliotecas documentales, metadatos, permisos y modelos de organización de documentos.</li><li>Manejo de SharePoint Admin Center, Microsoft 365 Admin Center y administración de OneDrive.</li><li>Experiencia con PowerShell para administración y automatización de tareas en Microsoft 365.</li><li>Conocimientos de Microsoft Entra ID, Microsoft 365 Groups y su integración con Teams.</li><li>Familiaridad con Microsoft Purview, políticas de retención, auditoría y protección de datos.</li><li>Buenas habilidades de comunicación para trabajar con equipos técnicos, líderes de negocio y usuarios de distintas áreas.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/microsoft-365-sharepoint-onedrive-administrator-improving-remote",
+    "fecha_extraccion": "2026-12-25T13:59:29.938813",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "community-manager-promarketing-remote-6a6b",
+    "categoria": "digital-marketing",
+    "titulo": "Community Manager Semisenior",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": 600,
+    "salario_max": 800,
+    "descripcion": "<ul><li>Experiencia gestionando redes sociales de marca, desde la planificación hasta la publicación y moderación.</li><li>Capacidad para presentar un caso en el que hayas detectado un problema u oportunidad, propuesto una estrategia y evaluado sus resultados.</li><li>Buena redacción en español y criterio para adaptar una misma idea a distintas marcas, plataformas y audiencias.</li><li>Manejo de herramientas de programación y analítica de redes. Valoramos la experiencia con varias marcas y el conocimiento de la audiencia chilena.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/community-manager-promarketing-remote-6a6b",
+    "fecha_extraccion": "2026-12-25T13:59:29.939029",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "lider-de-captacion-organica-coach-social-remote-94fe",
+    "categoria": "digital-marketing",
+    "titulo": "Líder de Captación Orgánica",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": 500,
+    "salario_max": 700,
+    "descripcion": "<ul><li><p>Experiencia liderando contenido y equipos.</p></li><li><p>Manejo de IA para planificar contenido.</p></li><li><p>Conocimientos de diseño, edición y métricas.</p></li></ul><p>En Coach Social trabajamos para que el contenido no solo publique, sino que <strong>funcione</strong>: buscamos una persona capaz de conectar estrategia, producción y medición. Valoramos la claridad para priorizar, la capacidad de entrenar y alinear a un equipo, y el enfoque en resultados (conversión a citas) usando datos.</p>",
+    "url": "https://www.getonbrd.com/jobs/lider-de-captacion-organica-coach-social-remote-94fe",
+    "fecha_extraccion": "2026-12-25T13:59:29.939242",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "cold-email-deliverability-specialist-zipisa-remote",
+    "categoria": "digital-marketing",
+    "titulo": "Cold Email & Deliverability Specialist",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": 700,
+    "salario_max": 900,
+    "descripcion": "<ul><li><p>Proven experience in cold email operations with a strong focus on deliverability (inbox placement, reputation management, and risk reduction).</p></li><li><p>Hands-on knowledge of email authentication (SPF, DKIM, DMARC) and the practical impact of configuration choices.</p></li><li><p>Experience using deliverability/monitoring tooling (e.g., inbox placement testing, bounce/complaint analytics, and reputation tracking) and turning results into improvements.</p></li><li><p>Strong understanding of list hygiene, warm-up/throttling strategies, and how audience quality affects spam risk.</p></li><li><p>Capability to run structured experimentation (A/B tests) and measure outcomes reliably.</p></li><li><p>Excellent troubleshooting skills when delivery degrades: root-cause analysis across authentication, infrastructure, content, and audience quality.</p></li><li><p>Comfort collaborating cross-functionally with product, marketing/growth, and engineering teams to operationalize improvements quickly.</p></li><li><p>Strong communication skills: we expect you to explain technical deliverability concepts in a way that leads to clear next actions.</p></li><li><p>A bias for documentation and process: we want repeatable playbooks for sustainable outbound performance.</p></li></ul>",
+    "url": "https://www.getonbrd.com/jobs/cold-email-deliverability-specialist-zipisa-remote",
+    "fecha_extraccion": "2026-12-25T13:59:29.939513",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "crm-automation-analyst-co-imagemaker-bogota",
+    "categoria": "digital-marketing",
+    "titulo": "CRM & Automation Analyst Co",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<div><font color=\"#1818ef\"><b>Imprescindibles (Must-have)</b></font></div><div><font color=\"#1818ef\"><b>Marketing Automation: Diseño y despliegue de flujos de comunicación. </b></font></div><div><font color=\"#1818ef\"><b>Herramientas de mensajería omnicanal: Experiencia con herramientas como Infobip.</b></font></div><div><font color=\"#1818ef\"><b>Experiencia CRM: Experiencia con herramientas como Salesforce, Hubspot y Zoho. </b></font></div><div><font color=\"#1818ef\"><b>Resolución analítica de incidencias técnicas: Diagnosticar y corregir fallos de integración o desalineación de datos entre mensajería, pauta y CRM bajo presión operativa.</b></font></div><div><font color=\"#1818ef\"><b><br></b></font></div><div><font color=\"#1818ef\"><b>Deseables (Nice-to-have)</b></font></div><div><font color=\"#1818ef\"><b>Estructuración de datos con JSON: Crear y validar esquemas JSON para el intercambio de información en integraciones vía API.</b></font></div><div><font color=\"#1818ef\"><b>Consultas básicas en SQL: Extraer y cruzar bases de datos para depurar audiencias o validar la integridad de los registros enviados a los canales.</b></font></div><div><font color=\"#1818ef\"><b>Meta Business Suite: Administración avanzada de Business Manager, gestión de cuentas publicitarias, catálogos y seguimiento.</b></font></div><div><font color=\"#1818ef\"><b>Estrategia de Paid Media: Configuración de audiencias y optimización de activos digitales en el ecosistema de Meta.</b></font></div><div><font color=\"#18",
+    "url": "https://www.getonbrd.com/jobs/crm-automation-analyst-co-imagemaker-bogota",
+    "fecha_extraccion": "2026-12-25T13:59:29.939801",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "trafficker-paid-search-filta-global-bogota-cali-medellin",
+    "categoria": "digital-marketing",
+    "titulo": "Trafficker Paid Search",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": 1200,
+    "salario_max": 1600,
+    "descripcion": "<ul><li>2+ years of hands-on experience managing paid search campaigns, with Google Ads experience as a must. Experience running several live accounts at the same time. Paid Social Knowledge: Demonstrated working knowledge of paid social platforms (e.g., Meta Ads Manager). </li><li>Analytics &amp; Data: Working knowledge of GA4 and strong analytical skills to interpret data and make data-driven decisions. Attention to Detail: Excellent attention to detail and organizational skills, especially for daily pacing and multi-account work. </li><li>Agency Mindset: Ability to thrive in a fast-paced agency environment and juggle multiple priorities. Reporting &amp; Presenting: Experience presenting results to internal teams, with clear and concise reporting. </li><li>English Communication: Advanced/C1 written and spoken English, with the confidence to work daily with US-based teams.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/trafficker-paid-search-filta-global-bogota-cali-medellin",
+    "fecha_extraccion": "2026-12-25T13:59:29.939879",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "email-sms-manager-dtc-gundersen-enterprises-remote",
+    "categoria": "digital-marketing",
+    "titulo": "Email & Sms Manager (Dtc)",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": 1500,
+    "salario_max": 2500,
+    "descripcion": "<p>You have hands-on experience operating and improving email and SMS programs in a direct-to-consumer environment, with a strong performance mindset and the ability to balance growth goals with customer trust and compliance.</p><ul><li><p><b>Experience:</b> Proven success managing email and SMS campaigns and lifecycle automation for a DTC brand (or equivalent CRM scope).</p></li><li><p><b>CRM Execution:</b> Comfortable building segmentation and automation logic, coordinating creative/copy, and running structured testing.</p></li><li><p><b>Analytics &amp; Optimization:</b> Strong understanding of KPIs and attribution; able to interpret results and implement improvements.</p></li><li><p><b>Deliverability &amp; Compliance:</b> Knowledge of list hygiene, consent practices, and best practices to maintain deliverability and reduce risk.</p></li><li><p><b>Communication:</b> Clear, brand-aligned writing and editing skills for promotional and lifecycle messaging.</p></li><li><p><b>Tools:</b> Experience with common ESP/CRM and SMS platforms (e.g., Klaviyo, Braze, Salesforce Marketing Cloud, Attentive, Postscript, or similar). You can quickly adapt to our stack.</p></li><li><p><b>Collaboration:</b> You work effectively with marketing, ecommerce, and customer-facing teams to ensure coordinated execution and feedback loops.</p></li><li><p><b>Soft skills:</b> Organized, detail-oriented, and proactive—able to manage multiple campaign timelines while maintaining quality under deadlines.</p>",
+    "url": "https://www.getonbrd.com/jobs/email-sms-manager-dtc-gundersen-enterprises-remote",
+    "fecha_extraccion": "2026-12-25T13:59:29.939936",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "qa-automation-engineer-dynamic-devs-santiago",
+    "categoria": "sysadmin-devops-qa",
+    "titulo": "QA Automation Engineer",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>Experiencia: mínimo 2 años como QA funcional y 2+ años como QA automatizador</li><li>Experiencia automatizando pruebas: Pruebas funcionales, pruebas de humo y pruebas no funcionales</li><li>Experiencia con herramientas de control de versiones</li><li>Experiencia probando APIs (karate, api rest, entre otros)</li><li>Experiencia usando Selenium, Cucumber y Postman</li><li>BDD</li><li>TDD</li><li>Conocimientos en Java (Framework SPRING y/o SPRING BOOT).</li><li>Conocimientos realizando pruebas unitarias y de integración</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-dynamic-devs-santiago",
+    "fecha_extraccion": "2026-12-25T13:59:31.003999",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "administrador-de-sistemas-bice-vida-santiago",
+    "categoria": "sysadmin-devops-qa",
+    "titulo": "Administrador de Sistemas",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li><strong>Formación:</strong> Ingeniería en Sistemas, Informática o carrera afín.</li><li><strong>Experiencia: </strong>Mínima de 2 años desarrollando el rol<strong>, </strong>trabajando en operación y administración de plataformas tecnológicas, incluyendo monitoreo de servidores y redes, procedimientos de escalamiento, coordinación con equipos internos y externos, seguimiento de casos, documentación e informes de gestión. </li><li><strong>Competencias técnicas: </strong>Gestión de servicios TI, conocimientos de Windows Server, Linux, plataformas de respaldo, bases de datos, herramientas DevOps y despliegue de aplicaciones, Servicios Cloud (AWS y Microsoft Azure), y operación y continuidad tecnológica</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/administrador-de-sistemas-bice-vida-santiago",
+    "fecha_extraccion": "2026-12-25T13:59:31.004233",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "site-reliability-engineer-jr-grupo-mariposa-remote",
+    "categoria": "sysadmin-devops-qa",
+    "titulo": "Site Reliability Engineer Jr",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<p>Título en Ingeniería en Informática, Sistemas, Computación o carrera afín.- Al menos 1 año de experiencia en operación de plataformas cloud, observabilidad, soporte de producción o SRE.- </p><p>Conocimientos en Google Cloud Platform (GKE, balanceo de carga, IAM) y/o Microsoft Azure (AKS, Azure Monitor).- Kubernetes y contenedores (Docker, Helm).- </p><p>Conocimientos sólidos en Datadog o herramientas similares: logs, APM y trazas, métricas, monitores y dashboards.- Troubleshooting de incidentes en producción, correlacionando logs, métricas y trazas.- Scripting en Python o Bash.- Fundamentos de redes y seguridad.- </p><p>Disponibilidad para participar en turnos de guardia (on-call).- Inglés básico, para leer documentación técnica.</p>",
+    "url": "https://www.getonbrd.com/jobs/site-reliability-engineer-jr-grupo-mariposa-remote",
+    "fecha_extraccion": "2026-12-25T13:59:31.004320",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "senior-infrastructure-engineer-improving-remote",
+    "categoria": "sysadmin-devops-qa",
+    "titulo": "Senior Infrastructure Engineer",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>8+ years of hands-on enterprise infrastructure engineering experience.</li><li>Strong technical expertise with VMware vSphere, vCenter, ESXi, and enterprise virtualization infrastructure.</li><li>Strong knowledge of Windows Server, Active Directory, Group Policy, DNS, and Microsoft infrastructure security.</li><li>Hands-on experience administering and securing Microsoft Remote Desktop Services environments, including RD Gateway, RD Web Access, Connection Broker, and RDS Session Hosts.</li><li>Experience implementing DMZ architectures, network segmentation, and secure remote access solutions.</li><li>Experience integrating infrastructure systems with enterprise SIEM platforms and implementing centralized security logging.</li><li>Experience with enterprise EDR technologies and endpoint security controls.</li><li>Strong understanding of enterprise networking, VLANs, firewalls, access control lists, and network segmentation.</li><li>Hands-on experience with enterprise backup and recovery platforms, including immutable backup technologies.</li><li>Experience supporting or improving disaster recovery infrastructure and secondary data center environments.</li><li>Strong understanding of email security technologies, including SPF, DKIM, DMARC, and email authentication monitoring.</li><li>Experience implementing or administering privileged access controls, service account security, and credential management solutions.</li><li>Experience deploying or operating vulnerability sc",
+    "url": "https://www.getonbrd.com/jobs/senior-infrastructure-engineer-improving-remote",
+    "fecha_extraccion": "2026-12-25T13:59:31.004397",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "devops-senior-coyanservices-remote-b248",
+    "categoria": "sysadmin-devops-qa",
+    "titulo": "DevOps Senior",
+    "modalidad": {
+      "data": {
+        "id": 3,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>Experiencia sólida (3+ años) administrando servicios en AWS (Lambda, RDS, EventBridge, SNS, SQS, SES, IAM, S3, EC2, ECS, Secret Manager, GuardDuty, Security Hub, CloudTrail, Cloudfront, CloudWatch, API Gateway, WAF, OpenSearch, DynamoDB, Redis, Route53, Step Functions).</li><li>Experiencia en infraestructura como código (Terraform y CloudFormation – excluyentes).</li><li>Experiencia en despliegue de aplicaciones móviles offline.</li><li>Uso de GitHub (gestión de código fuente) y GitHub Actions (automatización de despliegues).</li><li>Experiencia en análisis de código estático con SonarCloud.</li><li>Desarrollo en Python y Node.js con enfoque operacional.</li><li>Conocimientos en SQL, bases de datos transaccionales, NoSQL y bases embebidas.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/devops-senior-coyanservices-remote-b248",
+    "fecha_extraccion": "2026-12-25T13:59:31.004761",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 3, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "qa-automation-team-lead-grupo-mariposa-remote",
+    "categoria": "sysadmin-devops-qa",
+    "titulo": "QA Automation Team Lead",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>Al menos 5 años de experiencia en automatización de pruebas de software.</li><li>Al menos 2 años de experiencia liderando equipos técnicos de QA Automation.Experiencia comprobable diseñando e implementando estrategias de automatización.</li><li>Experiencia en automatización de aplicaciones Web y Mobile.Dominio de TypeScript, JavaScript y Node.js.</li><li>Experiencia con WebdriverIO y Appium.</li><li>Experiencia con Gherkin, BDD y Page Object Model.Experiencia con Git y GitHub.Experiencia en integración de pruebas automatizadas con pipelines CI/CD.</li><li>Experiencia con Jira y herramientas de gestión de casos de prueba como Zephyr.Conocimientos de bases de datos relacionales y no relacionales.</li><li>Experiencia en diagnóstico y resolución de problemas técnicos de automatización.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/qa-automation-team-lead-grupo-mariposa-remote",
+    "fecha_extraccion": "2026-12-25T13:59:31.005224",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "qa-automation-engineer-web-playwright-typescript-witi-remote",
+    "categoria": "sysadmin-devops-qa",
+    "titulo": "QA Automation Engineer Web (Playwright · TypeScript)",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>Idealmente más de 3 años de experiencia en QA.</li><li>Playwright con TypeScript usado en producción.</li><li>Diseño de pruebas funcionales y de regresión.</li><li>Pruebas de APIs REST (Postman, Karate o similar) y diagnóstico de errores entre backend y frontend.</li><li>Integración de suites de pruebas en CI/CD.</li><li>Manejo de Jira.</li><li>Uso práctico de IA agéntica en pruebas.</li><li>Residir en Chile o Uruguay.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-web-playwright-typescript-witi-remote",
+    "fecha_extraccion": "2026-12-25T13:59:31.005303",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "qa-mobile-automation-engineer-ios-android-witi-remote",
+    "categoria": "sysadmin-devops-qa",
+    "titulo": "QA Mobile Automation Engineer (iOS · Android)",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li>Idealmente más de 3 años probando apps iOS y Android.</li><li>Automatización mobile E2E real, con cualquier herramienta o lenguaje (Maestro, Appium, Detox u otra).</li><li>Pruebas funcionales en iOS y Android.</li><li>Pruebas de APIs REST y diagnóstico de errores entre backend y app.</li><li>Programación y buenas prácticas (clean code, patrones).</li><li>Manejo de Jira.</li><li>Uso práctico de IA agéntica en pruebas.</li><li>Residir en Chile o Uruguay.</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/qa-mobile-automation-engineer-ios-android-witi-remote",
+    "fecha_extraccion": "2026-12-25T13:59:31.005342",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "analista-monitoreo-transaccional-junior-prontopaga-santiago-33f1",
+    "categoria": "sysadmin-devops-qa",
+    "titulo": "Analista Monitoreo Transaccional (Junior)",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": false,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<p>· Formación académica:<br>Título Técnico o Profesional Informática.</p><p>· Experiencia:<br>No se requiere experiencia previa en cargos de monitoreo transaccional. Buscamos perfiles Junior, incluyendo personas recién egresadas o que estén iniciando su trayectoria profesional, con interés por desarrollarse en áreas de tecnología, operaciones y monitoreo.</p><p>· Conocimientos técnicos:<br>Conocimientos básicos de MySQL para ejecutar y revisar consultas previamente definidas, realizando ajustes menores según requerimientos operativos.</p>",
+    "url": "https://www.getonbrd.com/jobs/analista-monitoreo-transaccional-junior-prontopaga-santiago-33f1",
+    "fecha_extraccion": "2026-12-25T13:59:31.005386",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "No se pudo confirmar la ubicación laboral.",
+    "confianza_ubicacion": 40,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  },
+  {
+    "portal": "getonboard",
+    "id_externo": "devops-engineer-improving-remote-95dc",
+    "categoria": "sysadmin-devops-qa",
+    "titulo": "DevOps Engineer",
+    "modalidad": {
+      "data": {
+        "id": 1,
+        "type": "modality"
+      }
+    },
+    "remoto": true,
+    "salario_min": null,
+    "salario_max": null,
+    "descripcion": "<ul><li><strong>CI/CD:</strong> pipelines, plantillas reutilizables, despliegues y controles de calidad y seguridad automatizados.</li><li><strong>Infraestructura como código:</strong> aprovisionamiento en la nube, módulos reutilizables y mejora de estándares de confiabilidad, seguridad y costo.</li><li><strong>Hosting de aplicaciones:</strong> despliegues en servidores web, orquestación de contenedores y servicios gestionados, incluida la gestión de secretos.</li><li><strong>Observabilidad:</strong> monitoreo, logs y alertas, con liderazgo en el análisis de causa raíz</li></ul>",
+    "url": "https://www.getonbrd.com/jobs/devops-engineer-improving-remote-95dc",
+    "fecha_extraccion": "2026-12-25T13:59:31.005430",
+    "elegibilidad": "verificar_ubicacion",
+    "accion": "verificar",
+    "motivo_ubicacion": "La oferta es remota, pero no confirma elegibilidad desde Chile.",
+    "confianza_ubicacion": 50,
+    "evidencia_ubicacion": [
+      "Modalidad: {'data': {'id': 1, 'type': 'modality'}}"
+    ],
+    "requiere_verificacion": true
+  }
+]

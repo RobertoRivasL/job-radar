@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "nota": "Pesos iniciales por calibrar con postulaciones reales. La suma de cada perfil debe ser 1.0.",
+  "default": {
+    "experiencia_laboral": 0.30,
+    "competencias_tecnicas": 0.25,
+    "responsabilidades_cargo": 0.20,
+    "formacion_certificaciones": 0.15,
+    "ubicacion_modalidad": 0.10
+  },
+  "umbrales": {
+    "prioridad_alta": 85,
+    "recomendar_postulacion": 70,
+    "revisar": 55,
+    "prioridad_baja": 40
+  }
+}

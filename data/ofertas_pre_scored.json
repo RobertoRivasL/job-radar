@@ -1,0 +1,346 @@
+[
+  {
+    "titulo": "Partners Distributors Sales Executive o KAM",
+    "categoria": "sales",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/kam-b2b-o-ejecutivo-b2c-bsale-morelia",
+    "mejor_track": "gerencia_general",
+    "archivo_pdf": "data/cvs_raw/cv_gerencia_general.pdf",
+    "pre_score_keywords": 16.7,
+    "keywords_encontradas": [
+      "administración de empresas"
+    ],
+    "requiere_evaluacion_completa": true
+  },
+  {
+    "titulo": "Sales Executive B2g Mercado Público",
+    "categoria": "sales",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/sales-executive-mercado-publico-rankmi-santiago",
+    "mejor_track": "tech_b2b",
+    "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+    "pre_score_keywords": 11.1,
+    "keywords_encontradas": [
+      "ventas b2b"
+    ],
+    "requiere_evaluacion_completa": true
+  },
+  {
+    "titulo": "Account Executive SaaS B2B – Venta a Colegios",
+    "categoria": "sales",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/account-executive-lirmi-chile-spa-santiago",
+    "mejor_track": "tech_b2b",
+    "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+    "pre_score_keywords": 11.1,
+    "keywords_encontradas": [
+      "ventas b2b"
+    ],
+    "requiere_evaluacion_completa": true
+  },
+  {
+    "titulo": "Ejecutivo(a) Comercial Venta Cruzada",
+    "categoria": "sales",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/ejecutivo-a-comercial-venta-cruzada-bsale-remote",
+    "mejor_track": "tech_b2b",
+    "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+    "pre_score_keywords": 11.1,
+    "keywords_encontradas": [
+      "venta consultiva"
+    ],
+    "requiere_evaluacion_completa": true
+  },
+  {
+    "titulo": "Business Development Rep. (BDR)",
+    "categoria": "sales",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/business-development-rep-bdr-zerviz-technologies-santiago",
+    "mejor_track": "tech_b2b",
+    "archivo_pdf": "data/cvs_raw/cv_tech_b2b.pdf",
+    "pre_score_keywords": 11.1,
+    "keywords_encontradas": [
+      "venta consultiva"
+    ],
+    "requiere_evaluacion_completa": true
+  },
+  {
+    "titulo": "Senior Account Executive",
+    "categoria": "sales",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/senior-account-executive-devsu-mcallen-texas",
+    "mejor_track": "supply_chain",
+    "archivo_pdf": "data/cvs_raw/cv_supply_chain.pdf",
+    "pre_score_keywords": 10.0,
+    "keywords_encontradas": [
+      "procurement"
+    ],
+    "requiere_evaluacion_completa": true
+  },
+  {
+    "titulo": "Digital Performance Marketing",
+    "categoria": "digital-marketing",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/digital-performance-marketing-greenti-remote",
+    "mejor_track": "operaciones_flota",
+    "archivo_pdf": "data/cvs_raw/cv_operaciones_flota.pdf",
+    "pre_score_keywords": 8.3,
+    "keywords_encontradas": [
+      "mejora continua"
+    ],
+    "requiere_evaluacion_completa": true
+  },
+  {
+    "titulo": "Alumno en Práctica Ing. Comercial Área Riesgos Técnicos",
+    "categoria": "sales",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/alumno-en-practica-ing-comercial-area-riesgos-tecnicos-bice-vida-santiago",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Coordinador de Ventas Regional",
+    "categoria": "sales",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/gerente-de-ventas-regional-bsale-guadalajara",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Senior Account Manager",
+    "categoria": "sales",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/senior-account-manager-devsu-chicago-il",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Prospectador de Ventas",
+    "categoria": "sales",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/prospectador-de-ventas-comunidadfeliz-remote-2aa8",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Alumno en Práctica Experiencia de Clientes",
+    "categoria": "digital-marketing",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/alumno-en-practica-experiencia-de-clientes-bice-vida-santiago",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Alumno en Práctica en Marketing Digital",
+    "categoria": "digital-marketing",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/alumno-en-practica-en-marketing-digital-bice-vida-santiago",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Microsoft 365 / Sharepoint & Onedrive Administrator",
+    "categoria": "digital-marketing",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/microsoft-365-sharepoint-onedrive-administrator-improving-remote",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Community Manager Semisenior",
+    "categoria": "digital-marketing",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/community-manager-promarketing-remote-6a6b",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Líder de Captación Orgánica",
+    "categoria": "digital-marketing",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/lider-de-captacion-organica-coach-social-remote-94fe",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Cold Email & Deliverability Specialist",
+    "categoria": "digital-marketing",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/cold-email-deliverability-specialist-zipisa-remote",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "CRM & Automation Analyst Co",
+    "categoria": "digital-marketing",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/crm-automation-analyst-co-imagemaker-bogota",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Trafficker Paid Search",
+    "categoria": "digital-marketing",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/trafficker-paid-search-filta-global-bogota-cali-medellin",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Email & Sms Manager (Dtc)",
+    "categoria": "digital-marketing",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/email-sms-manager-dtc-gundersen-enterprises-remote",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "QA Automation Engineer",
+    "categoria": "sysadmin-devops-qa",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-dynamic-devs-santiago",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Administrador de Sistemas",
+    "categoria": "sysadmin-devops-qa",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/administrador-de-sistemas-bice-vida-santiago",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Site Reliability Engineer Jr",
+    "categoria": "sysadmin-devops-qa",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/site-reliability-engineer-jr-grupo-mariposa-remote",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Senior Infrastructure Engineer",
+    "categoria": "sysadmin-devops-qa",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/senior-infrastructure-engineer-improving-remote",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "DevOps Senior",
+    "categoria": "sysadmin-devops-qa",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/devops-senior-coyanservices-remote-b248",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "QA Automation Team Lead",
+    "categoria": "sysadmin-devops-qa",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/qa-automation-team-lead-grupo-mariposa-remote",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "QA Automation Engineer Web (Playwright · TypeScript)",
+    "categoria": "sysadmin-devops-qa",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-web-playwright-typescript-witi-remote",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "QA Mobile Automation Engineer (iOS · Android)",
+    "categoria": "sysadmin-devops-qa",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/qa-mobile-automation-engineer-ios-android-witi-remote",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "Analista Monitoreo Transaccional (Junior)",
+    "categoria": "sysadmin-devops-qa",
+    "remoto": false,
+    "url": "https://www.getonbrd.com/jobs/analista-monitoreo-transaccional-junior-prontopaga-santiago-33f1",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  },
+  {
+    "titulo": "DevOps Engineer",
+    "categoria": "sysadmin-devops-qa",
+    "remoto": true,
+    "url": "https://www.getonbrd.com/jobs/devops-engineer-improving-remote-95dc",
+    "mejor_track": null,
+    "archivo_pdf": null,
+    "pre_score_keywords": 0.0,
+    "keywords_encontradas": [],
+    "requiere_evaluacion_completa": false
+  }
+]

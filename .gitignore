@@ -1,0 +1,41 @@
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+.doppler/
+
+# Datos personales y CVs
+data/cvs_raw/*
+!data/cvs_raw/.gitkeep
+data/cv_master.json
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+
+# Python / Scrapy
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs y temporales
+*.log
+tmp/
+.DS_Store
+Thumbs.db
+
+# Respaldos locales
+*.bak
+*.backup
+*.tmp
+
+data/cv_master.json
+data/cvs_raw/
+data/llm_cache.db
+
+.venv/
+getonboard*.txt

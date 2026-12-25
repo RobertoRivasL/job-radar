@@ -1,0 +1,219 @@
+{
+  "resumen": {
+    "evaluadas": 0,
+    "verificar": 30,
+    "descartar": 0
+  },
+  "ofertas": [
+    {
+      "cola": "verificar",
+      "titulo": "Sales Executive B2g Mercado Público",
+      "url": "https://www.getonbrd.com/jobs/sales-executive-mercado-publico-rankmi-santiago",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Alumno en Práctica Ing. Comercial Área Riesgos Técnicos",
+      "url": "https://www.getonbrd.com/jobs/alumno-en-practica-ing-comercial-area-riesgos-tecnicos-bice-vida-santiago",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Coordinador de Ventas Regional",
+      "url": "https://www.getonbrd.com/jobs/gerente-de-ventas-regional-bsale-guadalajara",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Senior Account Executive",
+      "url": "https://www.getonbrd.com/jobs/senior-account-executive-devsu-mcallen-texas",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "Existe una restricción extranjera; falta confirmar modalidad."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Senior Account Manager",
+      "url": "https://www.getonbrd.com/jobs/senior-account-manager-devsu-chicago-il",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Account Executive SaaS B2B – Venta a Colegios",
+      "url": "https://www.getonbrd.com/jobs/account-executive-lirmi-chile-spa-santiago",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Ejecutivo(a) Comercial Venta Cruzada",
+      "url": "https://www.getonbrd.com/jobs/ejecutivo-a-comercial-venta-cruzada-bsale-remote",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Partners Distributors Sales Executive o KAM",
+      "url": "https://www.getonbrd.com/jobs/kam-b2b-o-ejecutivo-b2c-bsale-morelia",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Prospectador de Ventas",
+      "url": "https://www.getonbrd.com/jobs/prospectador-de-ventas-comunidadfeliz-remote-2aa8",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Business Development Rep. (BDR)",
+      "url": "https://www.getonbrd.com/jobs/business-development-rep-bdr-zerviz-technologies-santiago",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Digital Performance Marketing",
+      "url": "https://www.getonbrd.com/jobs/digital-performance-marketing-greenti-remote",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Alumno en Práctica Experiencia de Clientes",
+      "url": "https://www.getonbrd.com/jobs/alumno-en-practica-experiencia-de-clientes-bice-vida-santiago",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Alumno en Práctica en Marketing Digital",
+      "url": "https://www.getonbrd.com/jobs/alumno-en-practica-en-marketing-digital-bice-vida-santiago",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Microsoft 365 / Sharepoint & Onedrive Administrator",
+      "url": "https://www.getonbrd.com/jobs/microsoft-365-sharepoint-onedrive-administrator-improving-remote",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Community Manager Semisenior",
+      "url": "https://www.getonbrd.com/jobs/community-manager-promarketing-remote-6a6b",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Líder de Captación Orgánica",
+      "url": "https://www.getonbrd.com/jobs/lider-de-captacion-organica-coach-social-remote-94fe",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Cold Email & Deliverability Specialist",
+      "url": "https://www.getonbrd.com/jobs/cold-email-deliverability-specialist-zipisa-remote",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "CRM & Automation Analyst Co",
+      "url": "https://www.getonbrd.com/jobs/crm-automation-analyst-co-imagemaker-bogota",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Trafficker Paid Search",
+      "url": "https://www.getonbrd.com/jobs/trafficker-paid-search-filta-global-bogota-cali-medellin",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Email & Sms Manager (Dtc)",
+      "url": "https://www.getonbrd.com/jobs/email-sms-manager-dtc-gundersen-enterprises-remote",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "QA Automation Engineer",
+      "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-dynamic-devs-santiago",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Administrador de Sistemas",
+      "url": "https://www.getonbrd.com/jobs/administrador-de-sistemas-bice-vida-santiago",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Site Reliability Engineer Jr",
+      "url": "https://www.getonbrd.com/jobs/site-reliability-engineer-jr-grupo-mariposa-remote",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Senior Infrastructure Engineer",
+      "url": "https://www.getonbrd.com/jobs/senior-infrastructure-engineer-improving-remote",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "DevOps Senior",
+      "url": "https://www.getonbrd.com/jobs/devops-senior-coyanservices-remote-b248",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "QA Automation Team Lead",
+      "url": "https://www.getonbrd.com/jobs/qa-automation-team-lead-grupo-mariposa-remote",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "QA Automation Engineer Web (Playwright · TypeScript)",
+      "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-web-playwright-typescript-witi-remote",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "QA Mobile Automation Engineer (iOS · Android)",
+      "url": "https://www.getonbrd.com/jobs/qa-mobile-automation-engineer-ios-android-witi-remote",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "Analista Monitoreo Transaccional (Junior)",
+      "url": "https://www.getonbrd.com/jobs/analista-monitoreo-transaccional-junior-prontopaga-santiago-33f1",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "No se pudo confirmar la ubicación laboral."
+    },
+    {
+      "cola": "verificar",
+      "titulo": "DevOps Engineer",
+      "url": "https://www.getonbrd.com/jobs/devops-engineer-improving-remote-95dc",
+      "elegibilidad": "verificar_ubicacion",
+      "motivo": "La oferta es remota, pero no confirma elegibilidad desde Chile."
+    }
+  ]
+}
